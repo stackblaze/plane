@@ -1,8 +1,10 @@
 #!/bin/bash
 set -e
 python manage.py wait_for_db
-# Wait for migrations
-python manage.py wait_for_migrations
+# The api is the migrator: it runs the schema forward before anything else
+# starts (worker and beat keep waiting on wait_for_migrations). Template
+# deploys have no separate migrator service.
+python manage.py migrate --noinput
 
 # Create the default bucket
 #!/bin/bash
@@ -24,6 +26,9 @@ export MACHINE_SIGNATURE=$SIGNATURE
 python manage.py register_instance "$MACHINE_SIGNATURE"
 # Load the configuration variable
 python manage.py configure_instance
+
+# Skip /god-mode: seed admin + first workspace from ADMIN_* / WORKSPACE_* env
+python manage.py seed_from_env
 
 # Create the default bucket
 python manage.py create_bucket

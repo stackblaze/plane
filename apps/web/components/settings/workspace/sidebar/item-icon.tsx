@@ -6,11 +6,20 @@
 
 import type { IconGlyph } from "@makeplane/propel/components/icon";
 import {
-  BillingsOutline,
+  AccessAndRolesOutline,
+  AuditLogsOutline,
   BuildingOutline,
+  CustomersOutline,
+  DashboardsOutline,
   ExportOutline,
+  InitiativeOutline,
+  LibraryOutline,
   MembersOutline,
+  TeamspacesOutline,
+  TemplatesOutline,
+  UserCogOutline,
   WebhooksOutline,
+  WorkItemsOutline,
 } from "@makeplane/propel/icons";
 // plane imports
 import type { ISvgIcons } from "@plane/blocks/icons";
@@ -20,6 +29,15 @@ export const WORKSPACE_SETTINGS_ICONS: Record<TWorkspaceSettingsTabs, IconGlyph 
   general: BuildingOutline,
   members: MembersOutline,
   export: ExportOutline,
-  "billing-and-plans": BillingsOutline,
   webhooks: WebhooksOutline,
+  "issue-types": WorkItemsOutline,
+  customers: CustomersOutline,
+  teamspaces: TeamspacesOutline,
+  initiatives: InitiativeOutline,
+  dashboards: DashboardsOutline,
+  roles: AccessAndRolesOutline,
+  audit: AuditLogsOutline,
+  wiki: LibraryOutline,
+  scim: UserCogOutline,
+  "project-templates": TemplatesOutline,
 };

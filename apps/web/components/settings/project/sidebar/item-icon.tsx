@@ -13,9 +13,14 @@ import {
   MembersOutline,
   ModuleOutline,
   PagesOutline,
+  PropertiesOutline,
   StateOutline,
+  TemplatesOutline,
+  TimeInStateOutline,
+  TimeTrackingOutline,
   TriggerOutline,
   ViewsOutline,
+  WorkflowsOutline,
 } from "@makeplane/propel/icons";
 // plane imports
 import type { ISvgIcons } from "@plane/blocks/icons";
@@ -35,4 +40,10 @@ export const PROJECT_SETTINGS_ICONS: Record<TProjectSettingsTabs, IconGlyph | Re
   labels: LabelsOutline,
   estimates: EstimateOutline,
   automations: TriggerOutline,
+  properties: PropertiesOutline,
+  workflows: WorkflowsOutline,
+  templates: TemplatesOutline,
+  "time-tracking": TimeTrackingOutline,
+  slas: TimeInStateOutline,
+  "intake-forms": IntakeOutline,
 };
